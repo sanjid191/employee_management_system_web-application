@@ -1,8 +1,9 @@
 <?php
 $servername = "localhost";
 $username = "root";
-$password = "Sanjid#191";
+$password = "12345";
 $dbname = "EmplpyeeDataWeb";
+
 
 // Create connection
 $connection = new mysqli($servername, $username, $password, $dbname);

@@ -13,7 +13,7 @@
         if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             $servername = "localhost";
             $username = "root";
-            $password = "Sanjid#191";
+            $password = "12345";
             $dbname = "EmployeeDataWeb";
 
             // Create connection
